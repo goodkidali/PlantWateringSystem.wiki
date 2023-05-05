@@ -99,5 +99,6 @@ values were essentially perfected, reacting to the soil and determining whether 
 
 ### Full Final Report Document
 [Click Here to View the Full Report](https://github.com/goodkidali/PlantWateringSystem/blob/master/Documents/Ali%20Saheb%20-%20Minor%20Project%20Report%20W22.pdf)
-### Video Demonstration Link (Under 1 minute requirement therefore video is rushed)
+### Video Demonstration Link
+(Under 1 minute requirement therefore video is rushed)
 [Click Here to View the Video Demonstration](https://www.youtube.com/watch?v=BpeLGeHq-0M)
