@@ -1,4 +1,4 @@
-# Welcome to the PlantWateringSystem wiki!
+Welcome to the PlantWateringSystem wiki!
 
 This project was created for the EECS1021 course (Object-Oriented Programming from Sensors to Actuators)
 during my first year of software engineering at Lassonde School of Engineering, York University.
