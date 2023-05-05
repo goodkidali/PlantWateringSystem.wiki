@@ -97,3 +97,5 @@ These values were measured prior to the creation of the entire self watering sys
 what values were to be considered wet and dry. With a bit of fine tuning and troubleshooting, the 
 values were essentially perfected, reacting to the soil and determining whether it requires water or not
 
+### Full Final Report Document
+https://github.com/goodkidali/PlantWateringSystem/blob/master/Documents/Ali%20Saheb%20-%20Minor%20Project%20Report%20W22.pdf
